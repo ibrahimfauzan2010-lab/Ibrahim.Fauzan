@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ibrahim fauzan — Portofolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <a href="#home" class="logo">IBRAHIM FAUZAN<em>.</em></a>
+    <nav><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a
+        href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <p class="label">My name is</p>
+        <h1>IBRAHIM FAUZAN<em>.</em></h1>
+        <p class="sub">Beginner Web Designer</p>
+        <p>Hello, I am someone who is interested in technology and learning how to build websites.</p>
+        <a href="#skills" class="tombol">Skills →</a>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="judul reveal">
+        <h2>ABOUT</h2>
+      </div>
+      <div class="grid dua">
+        <div class="reveal">
+          <p class="besar">Ibrahim fauzan.</p>
+          <p>Hello, my name is Ibrahim Fauzan I usually called Baim and I have an interest in coding.</p>
+        </div>
+        <figure class="potret"><img src="img/baim.jpeg" alt="Foto Ibrahim" height="400" width="300"></figure>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="judul reveal">
+        <h2>SKILLS</h2>
+      </div>
+        <div class="skill-list">
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML">
+                <h3>HTML</h3>
+                <p>Learning website structure.</p>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS">
+                <h3>CSS</h3>
+                <p>Learning website styling.</p>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">
+                <h3>JavaScript</h3>
+                <p>Learning the basics.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="judul reveal">
+        <h2>PROJECTS</h2>
+      </div>
+        <div class="project-list">
+            <div class="project">
+                <h3>My First Website</h3>
+                <p>A simple website made using HTML and CSS.</p>
+            </div>
+
+            <div class="project">
+                <h3>Personal Portfolio</h3>
+                <p>A website to introduce myself and my skills.</p>
+            </div>
+        </div>
+    </section>
+
+      </div>
+    </section>
+    <section id="contact" class="contact">
+      <h2>CONTACT</h2>
+      <form id="contact">
+        <label for="nama">Nama</label>
+        <input id="nama" name="nama" type="text" placeholder="masukkan nama" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="masukkan email" required>
+        <label for="telepon">No Telepon</label>
+        <input id="telepon" name="telepon" type="tel" placeholder="masukkan no telepon" required>
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" name="pesan" placeholder="masukkan pesan" required></textarea>
+        <button type="submit">Kirim Pesan</button>
+      </form>
+    </section>
+  </main>
+  <footer>© 2026 Ibrahim Fauzan. All rights reserved.</footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
